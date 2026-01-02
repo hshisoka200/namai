@@ -1,0 +1,8 @@
+{
+  "name": "NOMAI Experience Marrakech",
+  "description": "A luxury adventure booking platform for exclusive Marrakech Palm Grove desert experiences featuring quad biking, buggy tours, and camel treks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
